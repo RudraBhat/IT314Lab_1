@@ -54,7 +54,8 @@ private:
             if (nums[mid] == target)
             {
                 ans = mid;
-                high = mid - 1;
+                // FIX: Move right to find the LAST occurrence
+                low = mid + 1;
             }
             else if (nums[mid] < target)
             {
