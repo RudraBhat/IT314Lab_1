@@ -19,7 +19,8 @@ private:
         int low = 0, high = nums.size() - 1;
         int ans = -1;
 
-        while (low < high)
+        // FIX: Added '=' to handle single-element boundaries
+        while (low <= high)
         {
             int mid = low + (high - low) / 2;
 
